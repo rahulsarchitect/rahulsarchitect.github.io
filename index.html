@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theasys VR Viewer</title>
+    <style>
+        /* This ensures the page has no white margins and uses the full height */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden; /* Prevents scrollbars */
+            background-color: #000; /* nice dark background while loading */
+        }
+        
+        /* This stretches the iframe to fill the browser window */
+        iframe {
+            width: 100%;
+            height: 100%; 
+            border: none;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <iframe 
+        src="https://www.theasys.io/viewer/j7ljVlPKGoCtC8pyEKQy04EjHsU29Y" 
+        allowfullscreen="true" 
+        frameborder="0" 
+        scrolling="no" 
+        allow="vr; gyroscope; accelerometer; xr-spatial-tracking"
+    ></iframe>
+
+</body>
+</html>
